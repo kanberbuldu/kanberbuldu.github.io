@@ -61,6 +61,7 @@ h2 { font: 800 26px/1.2 var(--display); margin: 0 0 14px; color: var(--ink); }
 .btn.ghost { background: #eaf3ff; color: var(--blue); }
 .soon { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 18px; background: linear-gradient(135deg, #9a6bff, #3fa9ff); color: #fff; font: 800 30px var(--display); flex: none; }
 .tag { font: 800 12px var(--body); background: #fff3c4; color: #8a5a00; border-radius: 999px; padding: 2px 10px; align-self: flex-start; }
+.links .tag { align-self: center; font-size: 14px; padding: 8px 14px; }
 
 .about { display: grid; grid-template-columns: 200px 1fr; gap: 24px; align-items: center; background: var(--card); border-radius: 24px; padding: 22px; box-shadow: 0 14px 30px -22px rgba(10,50,110,.5); }
 .about img { width: 100%; max-width: 200px; height: auto; }
@@ -100,6 +101,7 @@ html[lang="en"] [data-tr] { display: none; }
           <div class="links">
             <a class="btn play" href="https://play.google.com/store/apps/details?id=com.toprakstudio.furboom">▶ Google Play</a>
             <a class="btn ghost" href="furboom-privacy/"><span data-tr>Gizlilik</span><span data-en>Privacy</span></a>
+            <a class="btn ghost" href="furboom-privacy/terms.html"><span data-tr>Şartlar</span><span data-en>Terms</span></a>
           </div>
         </article>
         <article class="app">
@@ -110,20 +112,25 @@ html[lang="en"] [data-tr] { display: none; }
           <div class="links">
             <a class="btn play" href="https://play.google.com/store/apps/details?id=com.toprakstudio.kelimedetektifi">▶ Google Play</a>
             <a class="btn ghost" href="kelime-dedektifi-privacy/"><span data-tr>Gizlilik</span><span data-en>Privacy</span></a>
+            <a class="btn ghost" href="kelime-dedektifi-privacy/terms.html"><span data-tr>Şartlar</span><span data-en>Terms</span></a>
           </div>
         </article>
         <article class="app">
           <div class="top">
-            <div class="soon" aria-hidden="true">?</div>
-            <div><h3><span data-tr>Yeni bulmaca oyunu</span><span data-en>New puzzle game</span></h3><p><span data-tr>Mantık bulmacalarını seven herkes için.</span><span data-en>For everyone who loves logic puzzles.</span></p></div>
+            <img src="img/sudorobo.webp" width="72" height="72" alt="Sudorobo simgesi">
+            <div><h3>Sudorobo</h3><p><span data-tr>Sudoku tadında mantık bulmacası: bulmacayı çöz, sevimli robotunu tamamla!</span><span data-en>A Sudoku-style logic puzzle: solve it and complete your cute robot!</span></p></div>
           </div>
-          <span class="tag"><span data-tr>Yakında</span><span data-en>Coming soon</span></span>
+          <div class="links">
+            <span class="tag"><span data-tr>Yakında</span><span data-en>Coming soon</span></span>
+            <a class="btn ghost" href="sudorobo-privacy/"><span data-tr>Gizlilik</span><span data-en>Privacy</span></a>
+            <a class="btn ghost" href="sudorobo-privacy/terms.html"><span data-tr>Şartlar</span><span data-en>Terms</span></a>
+          </div>
         </article>
       </div>
     </section>
 
     <section class="about" aria-labelledby="aboutH">
-      <img src="img/logo.webp" width="480" height="480" alt="Toprak Studio dairesel logosu: ortada gözlü T rozeti">
+      <img src="img/logo.webp" width="480" height="480" alt="Toprak Studio dairesel logosu: ortada mavi TS monogramı">
       <div>
         <h2 id="aboutH"><span data-tr>Hakkımızda</span><span data-en>About us</span></h2>
         <p data-tr>Toprak Studio, Türkiye'de çalışan bağımsız bir mobil oyun ve uygulama stüdyosudur. Herkesin, özellikle de çocukların ve ailelerin gönül rahatlığıyla oynayabileceği, sade ve neşeli oyunlar yapıyoruz.</p>
@@ -144,6 +151,7 @@ html[lang="en"] [data-tr] { display: none; }
     <nav aria-label="Yasal">
       <a href="furboom-privacy/"><span data-tr>Furboom gizlilik politikası</span><span data-en>Furboom privacy policy</span></a>
       <a href="kelime-dedektifi-privacy/"><span data-tr>Kelime Dedektifi gizlilik politikası</span><span data-en>Kelime Dedektifi privacy policy</span></a>
+      <a href="sudorobo-privacy/"><span data-tr>Sudorobo gizlilik politikası</span><span data-en>Sudorobo privacy policy</span></a>
     </nav>
     © 2026 Toprak Studio
   </footer>
